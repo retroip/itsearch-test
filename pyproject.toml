@@ -1,0 +1,5 @@
+[project]
+name = "itsearch-test"
+version = "0.1.0"
+description = "Tyzdenny prehlad IT pracovnych ponuk"
+requires-python = ">=3.11"
